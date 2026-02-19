@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корпоративный мерч — брендирование и производство</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">MERCH<span>CORP</span></a>
+    <nav class="nav">
+      <a href="#about">О нас</a>
+      <a href="#services">Услуги</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero__inner">
+    <h1>Корпоративный мерч<br>под ваш бренд</h1>
+    <p>Футболки, худи, шоперы, кружки, стикеры и всё, что нужно для вашей команды и мероприятий.</p>
+    <a href="#contact" class="btn">Оставить заявку</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>О нас</h2>
+    <p>Мы делаем брендированный мерч для IT-компаний, стартапов и корпораций. От идеи до доставки — берём всё на себя: дизайн, производство, упаковку и логистику.</p>
+  </div>
+</section>
+
+<section id="services" class="section section--alt">
+  <div class="container">
+    <h2>Услуги</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card__icon">🎨</div>
+        <h3>Дизайн</h3>
+        <p>Разработка макетов и брендбуков для мерча. Адаптация вашего фирменного стиля.</p>
+      </div>
+      <div class="card">
+        <div class="card__icon">🏭</div>
+        <h3>Производство</h3>
+        <p>Собственное производство и проверенные партнёры. Тиражи от 10 штук.</p>
+      </div>
+      <div class="card">
+        <div class="card__icon">📦</div>
+        <h3>Логистика</h3>
+        <p>Упаковка, хранение и доставка по всей России и СНГ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="catalog" class="section">
+  <div class="container">
+    <h2>Каталог</h2>
+    <div class="cards">
+      <div class="card card--product">
+        <div class="card__img">👕</div>
+        <h3>Футболки</h3>
+        <p>от 890 ₽</p>
+      </div>
+      <div class="card card--product">
+        <div class="card__img">🧥</div>
+        <h3>Худи</h3>
+        <p>от 2 490 ₽</p>
+      </div>
+      <div class="card card--product">
+        <div class="card__img">👜</div>
+        <h3>Шоперы</h3>
+        <p>от 390 ₽</p>
+      </div>
+      <div class="card card--product">
+        <div class="card__img">☕</div>
+        <h3>Кружки</h3>
+        <p>от 490 ₽</p>
+      </div>
+      <div class="card card--product">
+        <div class="card__img">📒</div>
+        <h3>Блокноты</h3>
+        <p>от 350 ₽</p>
+      </div>
+      <div class="card card--product">
+        <div class="card__img">🏷️</div>
+        <h3>Стикеры</h3>
+        <p>от 90 ₽</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section--alt">
+  <div class="container">
+    <h2>Оставить заявку</h2>
+    <form class="form" id="contactForm">
+      <input type="text" name="name" placeholder="Имя" required>
+      <input type="email" name="email" placeholder="E-mail" required>
+      <input type="tel" name="phone" placeholder="Телефон">
+      <textarea name="message" placeholder="Расскажите, что вам нужно" rows="4"></textarea>
+      <button type="submit" class="btn">Отправить</button>
+    </form>
+    <p id="formResult" class="form-result"></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2026 MERCHCORP. Корпоративный мерч под ваш бренд.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
